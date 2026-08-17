@@ -64,15 +64,9 @@ streamlit run app.py
 ```
 This opens the app in your browser at `http://localhost:8501`.
 
-### 5. Or use the recommender directly in Python
-```python
-from src.recommender import MovieRecommender
 
-rec = MovieRecommender("data/movies_dataset.csv")
-print(rec.recommend("The Silent City", top_n=5))
-```
 
-### 6. (Optional) Run EDA
+### 5. (Optional) Run EDA
 ```bash
 python eda.py
 ```
