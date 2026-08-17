@@ -43,7 +43,7 @@ movie-recommendation-system/
 
 ### 1. Clone / download this repo
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/gagandeep399/Movie_Recommendation>
 cd movie-recommendation-system
 ```
 
@@ -90,19 +90,6 @@ Generates `assets/genre_distribution.png` and `assets/rating_distribution.png`.
 
 ---
 
-## 📤 Push to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Add Movie Recommendation System project"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
-```
-
----
-
 ## 🛠️ Tech Stack
 
 - Python 3
@@ -112,17 +99,3 @@ git push -u origin main
 - Matplotlib (EDA)
 
 ---
-
-## 📌 Note on the Dataset
-
-The dataset (`movies_dataset.csv`) is **synthetically generated** using
-`data/generate_data.py` so this project works fully offline with no
-external downloads or API keys — perfect for demos, learning, and
-portfolio use. Swap it out for a real dataset (e.g. TMDB, IMDb) anytime by
-keeping the same column structure.
-
----
-
-## 📄 License
-
-Free to use for learning and portfolio purposes.
